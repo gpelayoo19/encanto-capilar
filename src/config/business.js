@@ -3,7 +3,7 @@ export const business = {
   name: 'Encanto Capilar',
   tagline: 'Alisados & belleza consciente',
   logo: { src: '/images/logo.webp', width: 256, height: 256 },
-  url: 'https://www.encantocapilar.com', 
+  url: 'https://www.encantocapilar.com.co', 
   email: '',
   phone: '+57 312 630 0021',
   whatsapp: {
