@@ -11,6 +11,7 @@ const OPACITY = [1, 0.5, 0.2]; // foto activa, vecinas, lejanas
 
 const labels = {
   prev: 'Foto anterior',
+  next: 'Foto siguiente',
   dots: 'Elegir foto',
   dot: (k) => `Ver foto ${k + 1}`,
   play: 'Reproducir carrusel',
@@ -79,6 +80,7 @@ export default function GalleryCarousel() {
         active={c.logical}
         onSelect={c.goTo}
         onPrev={c.prev}
+        onNext={c.next}
         playing={playing}
         onTogglePlay={() => setPlaying((p) => !p)}
         labels={labels}
