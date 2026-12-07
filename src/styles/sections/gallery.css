@@ -1,0 +1,70 @@
+/* Galería: carrusel infinito con marcos */
+.gallery {
+  --w: clamp(210px,24vw,340px);
+  padding-bottom: clamp(36px,6vw,72px);
+}
+
+.gallery__viewport {
+  overflow: hidden;
+  touch-action: pan-y;
+  padding: 0 0 30px;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.gallery__viewport:active {
+  cursor: grabbing;
+}
+
+.gallery__viewport:focus-visible {
+  outline: 2px solid var(--wine);
+  outline-offset: -4px;
+  border-radius: 12px;
+}
+
+.gallery__track {
+  position: relative;
+  display: flex;
+  gap: clamp(14px,3vw,36px);
+  width: max-content;
+  transition: transform .5s ease;
+  will-change: transform;
+}
+
+.gallery__track.is-instant {
+  transition: none;
+}
+
+.gallery__slide {
+  flex: none;
+  width: var(--w);
+  transition: opacity .3s ease-in-out;
+  cursor: pointer;
+}
+
+.gallery__frame {
+  aspect-ratio: 4/5;
+  padding: 10px;
+  border-radius: calc(var(--w)/2) calc(var(--w)/2) 26px 26px;
+  background: linear-gradient(160deg,#fff 0%,var(--blush) 100%);
+  border: 1px solid var(--gold);
+  box-shadow: 0 14px 34px rgba(138,63,72,.14);
+}
+
+.gallery__inner {
+  height: 100%;
+  overflow: hidden;
+  background: var(--blush);
+  border-radius: calc(var(--w)/2 - 10px) calc(var(--w)/2 - 10px) 16px 16px;
+  box-shadow: 0 0 0 1px rgba(168,128,90,.5);
+}
+
+.gallery__inner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+}

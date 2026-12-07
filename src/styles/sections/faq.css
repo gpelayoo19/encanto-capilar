@@ -1,0 +1,45 @@
+/* Preguntas frecuentes */
+.faq {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 60px;
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq__item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+  cursor: pointer;
+  color: var(--ink);
+  font-size: 1.05rem;
+  list-style: none;
+}
+
+.faq__item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq__item summary svg {
+  transition: .2s;
+  color: var(--wine);
+}
+
+.faq__item[open] summary svg {
+  transform: rotate(45deg);
+}
+
+.faq__item p {
+  padding-bottom: 24px;
+  max-width: 60ch;
+}
+
+@media (max-width:900px) {
+  .faq {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,87 @@
+/* Servicios: carrusel horizontal (inclinado en móvil, recto en computador) */
+.services-track {
+  --cw: min(80vw,350px);
+  display: flex;
+  gap: 16px;
+  width: 100%;
+  padding: 28px calc((100% - var(--cw)) / 2) 36px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  cursor: grab;
+}
+
+.services-track::-webkit-scrollbar {
+  display: none;
+}
+
+.services-track.is-dragging {
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+  cursor: grabbing;
+  user-select: none;
+}
+
+.services-track.is-dragging .card {
+  pointer-events: none;
+}
+
+.services-track a,
+
+.services-track img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.services-track .card,
+
+.services-track .card:hover {
+  flex: 0 0 var(--cw);
+  scroll-snap-align: center;
+  transform: perspective(900px) rotateY(var(--ry,0deg)) scale(var(--sc,1));
+  opacity: var(--op,1);
+}
+
+/* En computador: 3 tarjetas rectas y compactas, sin inclinación */
+@media (min-width:901px) {
+  .services-track {
+    --area: min(1040px,92vw);
+    --cw: calc((var(--area) - 40px) / 3);
+    gap: 20px;
+    padding-inline: calc((100% - var(--area)) / 2);
+    clip-path: inset(-30px calc((100% - var(--area)) / 2));
+  }
+  .services-track .card {
+    transform: none;
+    opacity: 1;
+    padding: 28px;
+  }
+  .services-track .card__icon {
+    width: 54px;
+    height: 54px;
+    margin-bottom: 22px;
+  }
+  .services-track .card h3 {
+    font-size: 2rem;
+    margin: 10px 0 14px;
+  }
+  .services-track .card__text {
+    margin-bottom: 18px;
+    font-size: .95rem;
+  }
+  .services-track .card__meta {
+    margin-bottom: 18px;
+    font-size: .84rem;
+  }
+  .services-track .card .btn {
+    padding: 13px 20px;
+  }
+  .services-track .card:hover {
+    transform: translateY(-6px);
+    background: var(--blush);
+    border-color: var(--gold);
+    box-shadow: 0 20px 40px rgba(138,63,72,.16);
+  }
+}

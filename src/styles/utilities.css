@@ -1,0 +1,35 @@
+/* Utilidades de layout reutilizables */
+.container {
+  width: min(1200px,92%);
+  margin-inline: auto;
+}
+
+.section {
+  padding: clamp(36px,6vw,72px) 0;
+}
+
+.section--tint {
+  background: var(--sand);
+}
+
+.center {
+  text-align: center;
+}
+
+.muted {
+  opacity: .8;
+  font-size: .92rem;
+}
+
+.block {
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

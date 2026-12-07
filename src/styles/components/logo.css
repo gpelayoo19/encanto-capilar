@@ -1,0 +1,27 @@
+/* Logo (header y footer) */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo strong {
+  display: block;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 2rem;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.logo small {
+  font-size: .65rem;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+}
+
+.logo img {
+  height: 56px;
+  width: auto;
+  max-width: none;
+}

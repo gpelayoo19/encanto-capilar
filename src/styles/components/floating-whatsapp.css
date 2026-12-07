@@ -1,0 +1,24 @@
+/* Botón flotante de WhatsApp (debe cargarse después de button.css) */
+.fab {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  background: var(--wa);
+  color: #fff;
+  box-shadow: 0 0 0 8px rgba(0,115,63,.15),0 10px 24px rgba(0,0,0,.2);
+  padding: 14px 24px;
+}
+
+.fab:hover {
+  background: #005a31; 
+}
+
+@media (max-width:560px) {
+  .fab span {
+    display: none;
+  }
+  .fab {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,41 @@
+/* Botones (variantes: primary, ghost, link) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 999px;
+  font-weight: 500;
+  padding: 16px 30px;
+  transition: .25s;
+  cursor: pointer;
+}
+
+.btn span {
+  white-space: nowrap;
+}
+
+.btn--primary {
+  background: var(--wine);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(138,63,72,.25);
+}
+
+.btn--primary:hover {
+  background: var(--wine-d);
+  transform: translateY(-2px);
+}
+
+.btn--ghost {
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.btn--ghost:hover {
+  background: var(--blush);
+}
+
+.btn--link {
+  color: var(--wine);
+  padding: 8px 0;
+}

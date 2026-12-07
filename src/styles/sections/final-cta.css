@@ -1,0 +1,22 @@
+/* Llamado final a la acción */
+.final {
+  background: var(--blush);
+  padding: clamp(40px,6vw,72px) 0;
+}
+
+.final .lead {
+  margin-bottom: 28px;
+}
+
+.final__note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+  font-size: .92rem;
+}
+
+.final__note svg {
+  color: var(--wine);
+}

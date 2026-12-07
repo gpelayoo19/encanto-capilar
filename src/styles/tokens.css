@@ -1,0 +1,18 @@
+/* Variables de diseño: colores y tipografías. Aquí se cambia la paleta de todo el sitio. */
+:root {
+  --wine: #8a3f48;
+  --wine-d: #6f303a;
+  --ink: #4a2528;
+  --text: #6b4a4d;
+  --blush: #fddfdc;
+  --cream: #fff6f0;
+  --sand: #f8e9e2;
+  --gold: #a8805a;
+  --line: #ecd0c6;
+  --wa: #00733f;
+  --hero-a: #fabcb8;
+  --hero-b: #fdc8c4;
+  --serif: 'Cormorant Garamond',Georgia,serif;
+  --sans: 'Jost',system-ui,sans-serif;
+  --script: 'Great Vibes',cursive;
+}

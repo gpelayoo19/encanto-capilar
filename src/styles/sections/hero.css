@@ -1,0 +1,124 @@
+/* Hero y franja de confianza */
+.hero {
+  background: linear-gradient(135deg,var(--hero-a),var(--hero-b));
+  padding-top: calc(var(--header-h, 85px) + clamp(8px,2vw,24px)); /* deja libre el espacio del header */
+  overflow: hidden;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.hero__seo {
+  font-size: .9rem;
+  color: var(--gold);
+  font-weight: 400;
+  margin: 14px 0 28px;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero__proof {
+  margin-top: 28px;
+  font-size: .9rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.hero__hearts {
+  display: flex;
+  gap: 5px;
+  color: var(--wine);
+}
+
+
+.hero__media {
+  position: relative;
+  align-self: start;
+}
+
+.hero__media img {
+  width: 100%;
+  max-height: 640px;
+  object-fit: cover;
+  object-position: top;
+  -webkit-mask-image: linear-gradient(to right,transparent 0,#000 20%);
+  mask-image: linear-gradient(to right,transparent 0,#000 20%);
+}
+
+.hero__badge {
+  position: absolute;
+  left: -30px;
+  bottom: 40px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: var(--cream);
+  display: grid;
+  place-content: center;
+  text-align: center;
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.trust {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 40px;
+  padding: 32px 4%;
+  background: var(--cream);
+  border-radius: 50% 50% 0 0/60px 60px 0 0;
+}
+
+.trust li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* La foto se extiende hasta el borde derecho del navegador (el .hero recorta lo que sobra) */
+@media (min-width: 641px) {
+  .hero__media {
+    margin-right: calc((min(1200px, 92vw) - 100vw) / 2);
+  }
+}
+
+@media (max-width:900px) {
+  .hero__badge {
+    left: 10px;
+  }
+}
+
+@media (max-width:640px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+  .hero__media {
+    order: -1;
+  }
+  .hero__media img {
+    max-height: 380px;
+    -webkit-mask-image: linear-gradient(to bottom,#000 65%,transparent);
+    mask-image: linear-gradient(to bottom,#000 65%,transparent);
+  }
+  .hero__copy {
+    text-align: center;
+  }
+  .hero .eyebrow {
+    justify-content: center;
+  }
+  .hero__actions {
+    justify-content: center;
+  }
+  .hero__proof {
+    justify-content: center;
+  }
+}

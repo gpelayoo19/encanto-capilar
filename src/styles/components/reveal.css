@@ -1,0 +1,23 @@
+/* Aparición suave al hacer scroll (la activa el hook useScrollReveal).
+   Se usa la propiedad `translate` (no `transform`) para no chocar con los hover y efectos existentes. */
+[data-reveal] {
+  opacity: 0;
+  translate: 0 24px;
+}
+
+[data-reveal="in"] {
+  animation: reveal-up .8s cubic-bezier(.22, .8, .3, 1) var(--reveal-delay, 0ms) both;
+}
+
+@keyframes reveal-up {
+  from { opacity: 0; translate: 0 24px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    translate: none;
+    animation: none;
+  }
+}

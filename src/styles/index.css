@@ -1,0 +1,27 @@
+/* Punto de entrada de estilos. El ORDEN importa: base → componentes → secciones. */
+
+/* 1. Fundamentos */
+@import './tokens.css';
+@import './base.css';
+@import './utilities.css';
+
+/* 2. Componentes reutilizables (button.css debe ir antes de floating-whatsapp.css) */
+@import './components/typography.css';
+@import './components/button.css';
+@import './components/floating-whatsapp.css';
+@import './components/logo.css';
+@import './components/carousel-controls.css';
+@import './components/service-card.css';
+@import './components/reveal.css';
+
+/* 3. Secciones, en el orden en que aparecen en la página */
+@import './sections/header.css';
+@import './sections/hero.css';
+@import './sections/about.css';
+@import './sections/gallery.css';
+@import './sections/services.css';
+@import './sections/coverage.css';
+@import './sections/testimonials.css';
+@import './sections/faq.css';
+@import './sections/final-cta.css';
+@import './sections/footer.css';
